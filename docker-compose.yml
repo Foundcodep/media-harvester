@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   media-harvester:
-    build: .
+    image: ghcr.io/foundcodep/media-harvester:latest
     container_name: media-harvester
     restart: unless-stopped
     ports:
